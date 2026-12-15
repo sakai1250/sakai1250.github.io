@@ -27,6 +27,7 @@ TECHNICAL SKILLS
 - iOS / Web Development: prototype and application development
 
 SELECTED ENGINEERING PROJECTS
+- MAIORAL (iOS): flashcards for technical terms and slide-by-slide presentation rehearsal. App Store: https://apps.apple.com/jp/app/id6762557219 | GitHub: https://github.com/sakai1250/PresentMemo
 - kikonAshI (iOS): custom fashion AI with daily outfit suggestions and character growth features. App Store: https://apps.apple.com/jp/app/kikonashi/id6502258139 | GitHub: https://github.com/sakai1250/hacku2023
 - 超kAI蔵 (iOS): up to 4x AI super-resolution with folder classification and note-taking for research use. App Store: https://apps.apple.com/jp/app/id6751739848 | GitHub: https://github.com/sakai1250/super_res
 - Who is GT? (iOS): image-AI-versus-user game built around visual classification. App Store: https://apps.apple.com/jp/app/id6755972438 | GitHub: https://github.com/sakai1250/Who-is-the-Ground-Truth-
@@ -66,17 +67,18 @@ International Conferences & Workshops - Peer-Reviewed
    Paper: https://link.springer.com/chapter/10.1007/978-3-031-91578-9_13
 
 Domestic Conferences & Symposia
-8. T. Sakai, K. Hotta. "Medical Image Classification with MedViTV2-KAN Using Rational Function Bases." FIT 2026, Fukuoka - Oral.
-9. T. Sakai, K. Hotta. "Gabor-KAN: Kolmogorov-Arnold Networks with Complex Gabor Wavelets for Medical Image Classification." MIRU 2026, Nagasaki - Peer-reviewed Poster.
-10. T. Sakai, T. Nakamura, H. Shimizu, K. Hotta. "Visibility-Gated ConvGRU for Robust Multi-View Pedestrian Detection and Tracking in BEV Space." DIA 2026, Kochi - Peer-reviewed Oral.
-11. T. Sakai, K. Hotta. "Improving Noise Robustness in Medical Image Classification via Dynamic Integration of CNN and KAN." JSMBE Tokai Branch Meeting 2025, Aichi - Oral.
-12. T. Sakai, K. Hotta. "Gradient Consistency Regularization and Dynamic Knowledge Distillation for Continual Learning on Imbalanced Data." MIRU 2025, Kyoto - Peer-reviewed Oral.
-13. S. Kamiya, T. Sakai, H. Kojima, K. Kuchitsu, T. Tomoi, K. Hotta. "Tip Tracking of Marchantia Rhizoids from Limited Labeled Data." DIA 2025, Fukui - Peer-reviewed Poster.
-14. T. Sakai, T. Yonekura, K. Hotta. "Unsupervised Arabidopsis Tip Tracking Using SAM2 and Mask Skeletonization." IPSJ National Convention 2025, Osaka - Oral.
-15. K. Toida, T. Sakai, et al. "Improving Multi-Object Tracking Accuracy Using Multiple Views." SSII 2025, Tokyo - Peer-reviewed Poster.
-16. T. Sakai, K. Hotta. "Long-Tailed Data Classification by Increasing and Decreasing Neurons During Training." ViEW 2024, Kanagawa - Peer-reviewed Poster.
-17. T. Sakai, K. Hotta. "Image Classification with Deep Neural Networks Considering Neuron Similarity." Tokai-Section Joint Conference 2024 - Oral.
-18. T. Sakai, K. Hotta. "Growing Deep Neural Network Considering the Distribution of Neuron Similarity." IPSJ CVIM 2024 Bachelor Thesis Session - Oral.
+8. T. Sakai, K. Hotta. "Continual Learning under Imbalanced Distributions via Task-Dependent Gradient Control and Prediction Uncertainty-Based Knowledge Distillation." ViEW 2026, Kanagawa - Peer-reviewed Poster.
+9. T. Sakai, K. Hotta. "Medical Image Classification with MedViTV2-KAN Using Rational Function Bases." FIT 2026, Fukuoka - Oral.
+10. T. Sakai, K. Hotta. "Gabor-KAN: Kolmogorov-Arnold Networks with Complex Gabor Wavelets for Medical Image Classification." MIRU 2026, Nagasaki - Peer-reviewed Poster.
+11. T. Sakai, T. Nakamura, H. Shimizu, K. Hotta. "Visibility-Gated ConvGRU for Robust Multi-View Pedestrian Detection and Tracking in BEV Space." DIA 2026, Kochi - Peer-reviewed Oral.
+12. T. Sakai, K. Hotta. "Improving Noise Robustness in Medical Image Classification via Dynamic Integration of CNN and KAN." JSMBE Tokai Branch Meeting 2025, Aichi - Oral.
+13. T. Sakai, K. Hotta. "Gradient Consistency Regularization and Dynamic Knowledge Distillation for Continual Learning on Imbalanced Data." MIRU 2025, Kyoto - Peer-reviewed Oral.
+14. S. Kamiya, T. Sakai, H. Kojima, K. Kuchitsu, T. Tomoi, K. Hotta. "Tip Tracking of Marchantia Rhizoids from Limited Labeled Data." DIA 2025, Fukui - Peer-reviewed Poster.
+15. T. Sakai, T. Yonekura, K. Hotta. "Unsupervised Arabidopsis Tip Tracking Using SAM2 and Mask Skeletonization." IPSJ National Convention 2025, Osaka - Oral.
+16. K. Toida, T. Sakai, et al. "Improving Multi-Object Tracking Accuracy Using Multiple Views." SSII 2025, Tokyo - Peer-reviewed Poster.
+17. T. Sakai, K. Hotta. "Long-Tailed Data Classification by Increasing and Decreasing Neurons During Training." ViEW 2024, Kanagawa - Peer-reviewed Poster.
+18. T. Sakai, K. Hotta. "Image Classification with Deep Neural Networks Considering Neuron Similarity." Tokai-Section Joint Conference 2024 - Oral.
+19. T. Sakai, K. Hotta. "Growing Deep Neural Network Considering the Distribution of Neuron Similarity." IPSJ CVIM 2024 Bachelor Thesis Session - Oral.
 
 ACADEMIC SERVICE
 - Technical Program Committee, ECCV 2026 3rd Human-inspired Computer Vision Workshop - Jul. 2026 to Aug. 2026
